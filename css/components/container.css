@@ -1,0 +1,21 @@
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: 25px auto; 
+    padding: 25px 0; 
+    text-align: center; 
+}
+
+.container p {
+    max-width: 950px; 
+    margin: 25px auto; 
+    padding: 25px 0; 
+    line-height: 1.8;  
+    color: #444;      
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 50px 20px;
+    }
+}

@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Julius+Sans+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    margin: 0; 
+}
+
+h1, h2, h3 {
+    font-family: "Julius Sans One", sans-serif;
+    font-weight: bolder;
+    margin-top: 0;
+}
+
+h1 { font-size: 40px; } 
+h2 { font-size: 30px; }
+h3 { font-size: 22px; }
+
+a {
+    text-decoration: none;
+}

@@ -1,0 +1,55 @@
+.cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;        
+  margin-top: 60px; 
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 20px; 
+  padding: 15px 25px; 
+  background-color: white;
+  width: 100%;
+  max-width: 900px;
+  box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.card img {
+  width: 150px;     
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.card-text {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.card-text h3 {
+  font-size: 22px;
+  margin-top: 0;     
+  margin-bottom: -2px; 
+  font-family: "Julius Sans One", sans-serif;
+  line-height: 1.1;
+}
+
+.card-text p {
+  margin-top: 0;     
+  margin-bottom: 8px; 
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+.card .btn-blue {
+  align-self: flex-start;
+  padding: 6px 18px;  
+  margin-top: -2px;     
+  font-size: 13px;
+}
